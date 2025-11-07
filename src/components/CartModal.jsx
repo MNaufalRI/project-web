@@ -15,9 +15,9 @@ export default function CartModal({ isOpen, onClose, cartItems, onRemove, onUpda
   return (
     <div 
       className={`modal-overlay ${isOpen ? 'active' : ''}`} 
-      onClick={onClose} // Menutup jika klik overlay
+      onClick={onClose} 
     >
-      {/* Hentikan propagasi klik agar modal tidak tertutup saat diklik */}
+      {}
       <div className="modal-content cart-modal" onClick={(e) => e.stopPropagation()}>
         <button className="close-modal" onClick={onClose}>&times;</button>
         <h2>Isi Keranjang</h2>

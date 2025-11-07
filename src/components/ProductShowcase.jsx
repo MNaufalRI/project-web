@@ -9,7 +9,7 @@ export default function ProductShowcase({ onAddToCart }) {
   return (
     <div className="container">
       <section className="product-showcase">
-        <h2>Text</h2>
+        <h2>Menu Populer</h2>
         <p className="section-subtitle">Contoh Teks</p>
         
         <div className="product-grid">

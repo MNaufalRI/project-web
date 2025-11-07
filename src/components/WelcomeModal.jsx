@@ -15,7 +15,7 @@ export default function WelcomeModal({ isOpen, onClose }) {
     >
       <div className="modal-content">
         <button className="close-modal" onClick={onClose}>&times;</button>
-        <img src="" alt="Joy in a Box" />
+        <img src="" alt="" />
         <h2>Testing</h2>
         <p>Test</p>
         <a href="#" className="btn btn-primary" onClick={onClose}>More</a>

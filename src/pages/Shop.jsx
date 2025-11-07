@@ -13,7 +13,7 @@ export default function Shop({ onAddToCart }) {
   return (
     <div className="container" style={{ paddingTop: '4rem', paddingBottom: '4rem' }}>
       <h1 style={{ textAlign: 'center', fontFamily: 'var(--font-heading)', fontSize: '3rem', marginBottom: '1rem' }}>
-        Semua Kue
+        Semua Product
       </h1>
 
       {}

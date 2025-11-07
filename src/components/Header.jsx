@@ -12,9 +12,8 @@ export default function Header({ cartItemCount, onToggleCart }) {
     <header className={headerClass}>
       <nav className="navbar">
         <div className="nav-links">
-          <Link to="/shop">Shop</Link>
-          <Link to="/occasions">Occasions</Link>
-          <Link to="/custom-cake">Custom Cake</Link>
+          <Link to="/shop">Toko</Link>
+          <Link to="/custom-cake">Kustom Kue</Link>
         </div>
         <div className="logo">
           <Link to="/">
@@ -22,11 +21,10 @@ export default function Header({ cartItemCount, onToggleCart }) {
           </Link>
         </div>
         <div className="nav-icons">
-          {!isShopPage && <a href="#">Search</a>}
           
-          <a href="#">Account</a>
+          <a href="#">Akun</a>
           <button onClick={onToggleCart} className="nav-cart-btn">
-            Cart ({cartItemCount})
+            Keranjang ({cartItemCount})
           </button>
         </div>
       </nav>

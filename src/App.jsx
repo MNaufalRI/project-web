@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
-import Layout from './components/Layout';
-import Home from './pages/Home';
-import Shop from './pages/Shop';
-import Occasions from './pages/Occasions';
-import CustomCake from './pages/CustomCake';
-import WelcomeModal from './components/WelcomeModal';
-import CartModal from './components/CartModal';
+import Layout from './components/Layout.jsx';
+import Home from './pages/Home.jsx';
+import Shop from './pages/Shop.jsx';
+import Occasions from './pages/Occasions.jsx';
+import CustomCake from './pages/CustomCake.jsx';
+import WelcomeModal from './components/WelcomeModal.jsx';
+import CartModal from './components/CartModal.jsx';
+import AboutUs from './pages/AboutUs.jsx'; 
 
 function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -19,7 +20,7 @@ function App() {
       setIsModalOpen(true);
     }, 2000);
     return () => clearTimeout(timer);
-  }, []);
+  }, []); 
 
   const closeModal = () => setIsModalOpen(false);
   const toggleCart = () => setIsCartOpen(prev => !prev);
@@ -47,7 +48,7 @@ function App() {
   
   const handleUpdateQuantity = (productId, newQuantity) => {
     if (newQuantity < 1) {
-      handleRemoveFromCart(productId); 
+      handleRemoveFromCart(productId);
     } else {
       setCartItems(prev => prev.map(item =>
         item.id === productId ? { ...item, quantity: newQuantity } : item
@@ -70,10 +71,13 @@ function App() {
           }
         >
           {}
+          {}
           <Route index element={<Home onAddToCart={handleAddToCart} />} />
           <Route path="shop" element={<Shop onAddToCart={handleAddToCart} />} />
           <Route path="occasions" element={<Occasions />} />
           <Route path="custom-cake" element={<CustomCake />} />
+          {}
+          <Route path="about-us" element={<AboutUs />} />
         </Route>
       </Routes>
 
